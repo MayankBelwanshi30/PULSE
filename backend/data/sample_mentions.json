@@ -1,0 +1,937 @@
+[
+  {
+    "id": "255d66e6-d77a-4b67-98da-1bcc25b70d6d",
+    "brand": "Solene",
+    "platform": {
+      "id": "youtube",
+      "name": "YouTube"
+    },
+    "author": "vera_notes",
+    "followers": 268832,
+    "following": 1735,
+    "verified": true,
+    "location": "Chicago, IL",
+    "joined": 2018,
+    "text": "Tried NextGen before but Solene is just more reliable overall.",
+    "tags": [
+      "#Solene",
+      "#happycustomer"
+    ],
+    "entities": [
+      "Solene",
+      "NextGen"
+    ],
+    "sentiment": {
+      "label": "positive",
+      "score": 0.4
+    },
+    "engagement": 1664,
+    "likes": 1064,
+    "comments": 356,
+    "shares": 244,
+    "timestamp": "2026-08-06T18:14:22.511479+00:00"
+  },
+  {
+    "id": "7b029a15-db98-4931-b31a-e7b402b82d45",
+    "brand": "Solene",
+    "platform": {
+      "id": "x",
+      "name": "X"
+    },
+    "author": "maya_daily15",
+    "followers": 261,
+    "following": 1453,
+    "verified": false,
+    "location": "Sydney, AU",
+    "joined": 2017,
+    "text": "Tried Orbitly before but Solene is just more reliable overall.",
+    "tags": [
+      "#Solene",
+      "#happycustomer"
+    ],
+    "entities": [
+      "Solene",
+      "Orbitly"
+    ],
+    "sentiment": {
+      "label": "positive",
+      "score": 0.4
+    },
+    "engagement": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 1,
+    "timestamp": "2026-08-06T18:14:22.511540+00:00"
+  },
+  {
+    "id": "fc06d6a4-e343-4b83-853b-acf878ffd538",
+    "brand": "Solene",
+    "platform": {
+      "id": "tiktok",
+      "name": "TikTok"
+    },
+    "author": "tinytruths9",
+    "followers": 3938,
+    "following": 591,
+    "verified": false,
+    "location": "Austin, TX",
+    "joined": 2022,
+    "text": "Solene support ticket has been open for two weeks with no reply.",
+    "tags": [
+      "#Solene",
+      "#disappointed"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "neutral",
+      "score": 0.0
+    },
+    "engagement": 72,
+    "likes": 44,
+    "comments": 15,
+    "shares": 13,
+    "timestamp": "2026-08-06T18:14:22.511573+00:00"
+  },
+  {
+    "id": "f1f3bb4a-4b49-49b6-b484-0095c0bd67f8",
+    "brand": "Solene",
+    "platform": {
+      "id": "linkedin",
+      "name": "LinkedIn"
+    },
+    "author": "cole_reviews",
+    "followers": 7282,
+    "following": 248,
+    "verified": false,
+    "location": "Chicago, IL",
+    "joined": 2015,
+    "text": "Never using Solene again after how they handled my complaint.",
+    "tags": [
+      "#Solene",
+      "#refundme"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "neutral",
+      "score": 0.0
+    },
+    "engagement": 55,
+    "likes": 32,
+    "comments": 11,
+    "shares": 12,
+    "timestamp": "2026-08-06T18:14:22.511594+00:00"
+  },
+  {
+    "id": "fec1051f-fca9-433f-a936-b59c4c64459e",
+    "brand": "Solene",
+    "platform": {
+      "id": "reddit",
+      "name": "Reddit"
+    },
+    "author": "milo_reviews",
+    "followers": 30131,
+    "following": 1224,
+    "verified": false,
+    "location": "Denver, CO",
+    "joined": 2021,
+    "text": "My whole team switched to Solene this quarter, reliable and fast.",
+    "tags": [
+      "#Solene",
+      "#recommend"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "positive",
+      "score": 0.7273
+    },
+    "engagement": 236,
+    "likes": 154,
+    "comments": 49,
+    "shares": 33,
+    "timestamp": "2026-08-06T18:14:22.511618+00:00"
+  },
+  {
+    "id": "9bee15f9-5e46-4462-8678-9920e94b68d9",
+    "brand": "Solene",
+    "platform": {
+      "id": "news",
+      "name": "News"
+    },
+    "author": "harper_online",
+    "followers": 2908,
+    "following": 124,
+    "verified": false,
+    "location": "Austin, TX",
+    "joined": 2018,
+    "text": "Solene just announced a feature I've wanted for ages, awesome.",
+    "tags": [
+      "#Solene",
+      "#qualityfirst"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "positive",
+      "score": 0.4
+    },
+    "engagement": 89,
+    "likes": 60,
+    "comments": 19,
+    "shares": 10,
+    "timestamp": "2026-08-06T18:14:22.511636+00:00"
+  },
+  {
+    "id": "b3e3f2ff-24f6-4858-b6ea-1c63571ee251",
+    "brand": "Solene",
+    "platform": {
+      "id": "linkedin",
+      "name": "LinkedIn"
+    },
+    "author": "maya_daily",
+    "followers": 3373,
+    "following": 1627,
+    "verified": false,
+    "location": "Lisbon, PT",
+    "joined": 2021,
+    "text": "Solene's packaging and delivery experience felt premium and thoughtful.",
+    "tags": [
+      "#Solene",
+      "#worthit"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "neutral",
+      "score": 0.0
+    },
+    "engagement": 24,
+    "likes": 16,
+    "comments": 4,
+    "shares": 4,
+    "timestamp": "2026-08-06T18:14:22.511653+00:00"
+  },
+  {
+    "id": "1e83251c-c4b1-497f-a29d-2299a7914b75",
+    "brand": "Solene",
+    "platform": {
+      "id": "youtube",
+      "name": "YouTube"
+    },
+    "author": "wes_online",
+    "followers": 3579,
+    "following": 2001,
+    "verified": false,
+    "location": "Sydney, AU",
+    "joined": 2017,
+    "text": "Our Solene rollout went smoothly, the team was impressed with reliability.",
+    "tags": [
+      "#Solene",
+      "#qualityfirst"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "positive",
+      "score": 0.3636
+    },
+    "engagement": 93,
+    "likes": 51,
+    "comments": 14,
+    "shares": 28,
+    "timestamp": "2026-08-06T18:14:22.511675+00:00"
+  },
+  {
+    "id": "d42b1036-1c50-491b-ad22-80a56b8a1dcf",
+    "brand": "Solene",
+    "platform": {
+      "id": "youtube",
+      "name": "YouTube"
+    },
+    "author": "quietstorm",
+    "followers": 21712,
+    "following": 805,
+    "verified": false,
+    "location": "Chicago, IL",
+    "joined": 2018,
+    "text": "Solene released their quarterly numbers this morning.",
+    "tags": [
+      "#Solene",
+      "#justasking"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "neutral",
+      "score": 0.0
+    },
+    "engagement": 104,
+    "likes": 57,
+    "comments": 13,
+    "shares": 34,
+    "timestamp": "2026-08-06T18:14:22.511690+00:00"
+  },
+  {
+    "id": "728605cb-df8b-4b5e-92bd-dd18cb5015c3",
+    "brand": "Solene",
+    "platform": {
+      "id": "forums",
+      "name": "Forums"
+    },
+    "author": "vera_notes",
+    "followers": 4626,
+    "following": 479,
+    "verified": false,
+    "location": "Berlin, DE",
+    "joined": 2017,
+    "text": "Loyal Solene customer for three years now, never disappointed.",
+    "tags": [
+      "#Solene",
+      "#recommend"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "negative",
+      "score": -0.4444
+    },
+    "engagement": 29,
+    "likes": 17,
+    "comments": 6,
+    "shares": 6,
+    "timestamp": "2026-08-06T18:14:22.511707+00:00"
+  },
+  {
+    "id": "2605d516-51e6-4b9d-9c1b-0a06c7658e7b",
+    "brand": "Solene",
+    "platform": {
+      "id": "news",
+      "name": "News"
+    },
+    "author": "zoe.unfiltered",
+    "followers": 4670,
+    "following": 2256,
+    "verified": false,
+    "location": "Berlin, DE",
+    "joined": 2023,
+    "text": "Does anyone know if Solene ships internationally?",
+    "tags": [
+      "#Solene",
+      "#review"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "neutral",
+      "score": 0.0
+    },
+    "engagement": 60,
+    "likes": 40,
+    "comments": 12,
+    "shares": 8,
+    "timestamp": "2026-08-06T18:14:22.511729+00:00"
+  },
+  {
+    "id": "7211d7be-4a42-4504-ad8b-9a5db922c1b8",
+    "brand": "Solene",
+    "platform": {
+      "id": "forums",
+      "name": "Forums"
+    },
+    "author": "ivy_critic28",
+    "followers": 3730,
+    "following": 2323,
+    "verified": false,
+    "location": "Denver, CO",
+    "joined": 2024,
+    "text": "Shoutout to Solene, fast shipping and reliable product every time.",
+    "tags": [
+      "#Solene",
+      "#happycustomer"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "positive",
+      "score": 0.8
+    },
+    "engagement": 118,
+    "likes": 65,
+    "comments": 12,
+    "shares": 41,
+    "timestamp": "2026-08-06T18:14:22.511755+00:00"
+  },
+  {
+    "id": "255010e1-67dc-48b0-8476-11f15b26b752",
+    "brand": "Solene",
+    "platform": {
+      "id": "tiktok",
+      "name": "TikTok"
+    },
+    "author": "wes_online",
+    "followers": 30763,
+    "following": 2612,
+    "verified": false,
+    "location": "Sydney, AU",
+    "joined": 2018,
+    "text": "Been recommending Solene to everyone, quality has been consistent for months.",
+    "tags": [
+      "#Solene",
+      "#worthit"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "positive",
+      "score": 0.3636
+    },
+    "engagement": 335,
+    "likes": 203,
+    "comments": 36,
+    "shares": 96,
+    "timestamp": "2026-08-06T18:14:22.511774+00:00"
+  },
+  {
+    "id": "08674f70-763d-43b6-801c-7e86ff82a2b8",
+    "brand": "Solene",
+    "platform": {
+      "id": "forums",
+      "name": "Forums"
+    },
+    "author": "omar_reacts0",
+    "followers": 28867,
+    "following": 2607,
+    "verified": false,
+    "location": "Toronto, ON",
+    "joined": 2016,
+    "text": "Does Solene have a student discount program?",
+    "tags": [
+      "#Solene",
+      "#thinking"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "neutral",
+      "score": 0.0
+    },
+    "engagement": 215,
+    "likes": 132,
+    "comments": 49,
+    "shares": 34,
+    "timestamp": "2026-08-06T18:14:22.511790+00:00"
+  },
+  {
+    "id": "d0ceba3e-33ad-4d06-aa31-2bb49e3c8768",
+    "brand": "Solene",
+    "platform": {
+      "id": "instagram",
+      "name": "Instagram"
+    },
+    "author": "vera_notes",
+    "followers": 3647,
+    "following": 1115,
+    "verified": false,
+    "location": "Mumbai, IN",
+    "joined": 2016,
+    "text": "Does anyone know if Solene ships internationally?",
+    "tags": [
+      "#Solene",
+      "#justasking"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "neutral",
+      "score": 0.0
+    },
+    "engagement": 23,
+    "likes": 14,
+    "comments": 2,
+    "shares": 7,
+    "timestamp": "2026-08-06T18:14:22.511804+00:00"
+  },
+  {
+    "id": "302531d8-d1a0-4408-bfa9-e7e8914bb30a",
+    "brand": "Solene",
+    "platform": {
+      "id": "x",
+      "name": "X"
+    },
+    "author": "tess_signal",
+    "followers": 1428,
+    "following": 409,
+    "verified": false,
+    "location": "Sydney, AU",
+    "joined": 2023,
+    "text": "Tried Vertex Goods before but Solene is just more reliable overall.",
+    "tags": [
+      "#Solene",
+      "#recommend"
+    ],
+    "entities": [
+      "Solene",
+      "Vertex Goods"
+    ],
+    "sentiment": {
+      "label": "positive",
+      "score": 0.3636
+    },
+    "engagement": 16,
+    "likes": 9,
+    "comments": 3,
+    "shares": 4,
+    "timestamp": "2026-08-06T18:14:22.511822+00:00"
+  },
+  {
+    "id": "817cc007-b6c8-4cac-80f8-73b0d4672968",
+    "brand": "Solene",
+    "platform": {
+      "id": "tiktok",
+      "name": "TikTok"
+    },
+    "author": "mira_writes57",
+    "followers": 2411,
+    "following": 2696,
+    "verified": false,
+    "location": "Austin, TX",
+    "joined": 2023,
+    "text": "Saw an ad for Solene today, curious what people think.",
+    "tags": [
+      "#Solene",
+      "#justasking"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "neutral",
+      "score": 0.0
+    },
+    "engagement": 14,
+    "likes": 8,
+    "comments": 1,
+    "shares": 5,
+    "timestamp": "2026-08-06T18:14:22.511838+00:00"
+  },
+  {
+    "id": "1774606c-1e14-4311-a855-6970bad81b05",
+    "brand": "Solene",
+    "platform": {
+      "id": "forums",
+      "name": "Forums"
+    },
+    "author": "leo_reports",
+    "followers": 1313,
+    "following": 1419,
+    "verified": false,
+    "location": "Chicago, IL",
+    "joined": 2023,
+    "text": "Solene released their quarterly numbers this morning.",
+    "tags": [
+      "#Solene",
+      "#justasking"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "neutral",
+      "score": 0.0
+    },
+    "engagement": 14,
+    "likes": 9,
+    "comments": 2,
+    "shares": 3,
+    "timestamp": "2026-08-06T18:14:22.511852+00:00"
+  },
+  {
+    "id": "5b3766a6-b1a9-441f-81e1-e7fe3f8909a9",
+    "brand": "Solene",
+    "platform": {
+      "id": "news",
+      "name": "News"
+    },
+    "author": "milo_reviews26",
+    "followers": 3320,
+    "following": 1799,
+    "verified": false,
+    "location": "London, UK",
+    "joined": 2020,
+    "text": "Solene just announced a feature I've wanted for ages, awesome.",
+    "tags": [
+      "#Solene",
+      "#worthit"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "positive",
+      "score": 0.4
+    },
+    "engagement": 32,
+    "likes": 21,
+    "comments": 6,
+    "shares": 5,
+    "timestamp": "2026-08-06T18:14:22.511868+00:00"
+  },
+  {
+    "id": "07c1311b-0c38-4976-a6f8-183d04732118",
+    "brand": "Solene",
+    "platform": {
+      "id": "reddit",
+      "name": "Reddit"
+    },
+    "author": "theo_daily",
+    "followers": 2278,
+    "following": 895,
+    "verified": false,
+    "location": "Austin, TX",
+    "joined": 2019,
+    "text": "Solene mentioned in a roundup article about the industry today.",
+    "tags": [
+      "#Solene",
+      "#comparison"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "neutral",
+      "score": 0.0
+    },
+    "engagement": 14,
+    "likes": 9,
+    "comments": 1,
+    "shares": 4,
+    "timestamp": "2026-08-06T18:14:22.511891+00:00"
+  },
+  {
+    "id": "6c672e1b-fe7b-40c8-a0fe-55cf4b962626",
+    "brand": "Solene",
+    "platform": {
+      "id": "x",
+      "name": "X"
+    },
+    "author": "leo_reports",
+    "followers": 1542,
+    "following": 521,
+    "verified": false,
+    "location": "Austin, TX",
+    "joined": 2021,
+    "text": "Solene is way overpriced for what you actually get, would avoid.",
+    "tags": [
+      "#Solene",
+      "#refundme"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "negative",
+      "score": -0.7273
+    },
+    "engagement": 32,
+    "likes": 18,
+    "comments": 5,
+    "shares": 9,
+    "timestamp": "2026-08-06T18:14:22.511913+00:00"
+  },
+  {
+    "id": "7ddfcd4d-b829-4558-904b-6c0385ad5dbd",
+    "brand": "Solene",
+    "platform": {
+      "id": "reddit",
+      "name": "Reddit"
+    },
+    "author": "jordan.k",
+    "followers": 1650,
+    "following": 2741,
+    "verified": false,
+    "location": "Denver, CO",
+    "joined": 2024,
+    "text": "Solene's new release is outstanding, exactly what I wanted.",
+    "tags": [
+      "#Solene",
+      "#qualityfirst"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "positive",
+      "score": 0.4444
+    },
+    "engagement": 20,
+    "likes": 11,
+    "comments": 2,
+    "shares": 7,
+    "timestamp": "2026-08-06T18:14:22.511931+00:00"
+  },
+  {
+    "id": "7409867e-4e7c-4117-ad17-83384ddb118d",
+    "brand": "Solene",
+    "platform": {
+      "id": "instagram",
+      "name": "Instagram"
+    },
+    "author": "fresh_takes",
+    "followers": 141,
+    "following": 2241,
+    "verified": false,
+    "location": "Denver, CO",
+    "joined": 2022,
+    "text": "Switched to Solene last month and it's been a smooth, great experience.",
+    "tags": [
+      "#Solene",
+      "#lovethisbrand"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "positive",
+      "score": 0.6667
+    },
+    "engagement": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 1,
+    "timestamp": "2026-08-06T18:14:22.511948+00:00"
+  },
+  {
+    "id": "65974cff-cd3a-4362-8429-449b28b2cbf2",
+    "brand": "Solene",
+    "platform": {
+      "id": "facebook",
+      "name": "Facebook"
+    },
+    "author": "zoe.unfiltered",
+    "followers": 591,
+    "following": 2297,
+    "verified": false,
+    "location": "Singapore",
+    "joined": 2018,
+    "text": "Regret choosing Solene over Nimbus Labs, quality has really slipped.",
+    "tags": [
+      "#Solene",
+      "#avoidthis"
+    ],
+    "entities": [
+      "Solene",
+      "Nimbus Labs"
+    ],
+    "sentiment": {
+      "label": "positive",
+      "score": 0.4
+    },
+    "engagement": 10,
+    "likes": 6,
+    "comments": 1,
+    "shares": 3,
+    "timestamp": "2026-08-06T18:14:22.511963+00:00"
+  },
+  {
+    "id": "1f3dc4a6-16da-43e2-9fde-e77e28f3a667",
+    "brand": "Solene",
+    "platform": {
+      "id": "news",
+      "name": "News"
+    },
+    "author": "harper_online",
+    "followers": 3381,
+    "following": 2047,
+    "verified": false,
+    "location": "Toronto, ON",
+    "joined": 2023,
+    "text": "Solene sponsored a panel at the conference I'm attending.",
+    "tags": [
+      "#Solene",
+      "#thinking"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "neutral",
+      "score": 0.0
+    },
+    "engagement": 22,
+    "likes": 12,
+    "comments": 4,
+    "shares": 6,
+    "timestamp": "2026-08-06T18:14:22.511979+00:00"
+  },
+  {
+    "id": "ac5ead41-5b11-4ba3-9a8c-ea13f8d6d93e",
+    "brand": "Solene",
+    "platform": {
+      "id": "x",
+      "name": "X"
+    },
+    "author": "sam_thinks93",
+    "followers": 2287,
+    "following": 1754,
+    "verified": false,
+    "location": "Chicago, IL",
+    "joined": 2022,
+    "text": "Honestly Solene is the best in the category right now, highly recommend.",
+    "tags": [
+      "#Solene",
+      "#happycustomer"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "positive",
+      "score": 0.6667
+    },
+    "engagement": 18,
+    "likes": 10,
+    "comments": 4,
+    "shares": 4,
+    "timestamp": "2026-08-06T18:14:22.511995+00:00"
+  },
+  {
+    "id": "0fbc8090-276a-41e7-95b8-b1da78acf5b1",
+    "brand": "Solene",
+    "platform": {
+      "id": "linkedin",
+      "name": "LinkedIn"
+    },
+    "author": "nadia_reports67",
+    "followers": 932,
+    "following": 2534,
+    "verified": false,
+    "location": "Chicago, IL",
+    "joined": 2016,
+    "text": "Tried RivalCo before but Solene is just more reliable overall.",
+    "tags": [
+      "#Solene",
+      "#happycustomer"
+    ],
+    "entities": [
+      "Solene",
+      "RivalCo"
+    ],
+    "sentiment": {
+      "label": "positive",
+      "score": 0.4
+    },
+    "engagement": 11,
+    "likes": 6,
+    "comments": 1,
+    "shares": 4,
+    "timestamp": "2026-08-06T18:14:22.512014+00:00"
+  },
+  {
+    "id": "34ea8b4b-5348-4e7a-8fcd-4eaa8bfd277e",
+    "brand": "Solene",
+    "platform": {
+      "id": "news",
+      "name": "News"
+    },
+    "author": "big_signal",
+    "followers": 140881,
+    "following": 504,
+    "verified": true,
+    "location": "Sydney, AU",
+    "joined": 2022,
+    "text": "Solene's new pricing tiers feel like a bait and switch, avoid.",
+    "tags": [
+      "#Solene",
+      "#doNotBuy"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "negative",
+      "score": -0.3636
+    },
+    "engagement": 916,
+    "likes": 627,
+    "comments": 222,
+    "shares": 67,
+    "timestamp": "2026-08-06T18:14:22.512031+00:00"
+  },
+  {
+    "id": "42d60480-c3cc-4589-8e0d-8ff80fab332b",
+    "brand": "Solene",
+    "platform": {
+      "id": "reddit",
+      "name": "Reddit"
+    },
+    "author": "cole_reviews39",
+    "followers": 40527,
+    "following": 2783,
+    "verified": false,
+    "location": "Lisbon, PT",
+    "joined": 2017,
+    "text": "Solene's new release is outstanding, exactly what I wanted.",
+    "tags": [
+      "#Solene",
+      "#happycustomer"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "positive",
+      "score": 0.4444
+    },
+    "engagement": 311,
+    "likes": 174,
+    "comments": 38,
+    "shares": 99,
+    "timestamp": "2026-08-06T18:14:22.512047+00:00"
+  },
+  {
+    "id": "8f4df3d8-c26a-4395-8d29-e9d345d23877",
+    "brand": "Solene",
+    "platform": {
+      "id": "facebook",
+      "name": "Facebook"
+    },
+    "author": "sunny.codes",
+    "followers": 447,
+    "following": 943,
+    "verified": false,
+    "location": "Singapore",
+    "joined": 2020,
+    "text": "Solene just posted a hiring update, seems like they're expanding.",
+    "tags": [
+      "#Solene",
+      "#review"
+    ],
+    "entities": [
+      "Solene"
+    ],
+    "sentiment": {
+      "label": "neutral",
+      "score": 0.0
+    },
+    "engagement": 4,
+    "likes": 2,
+    "comments": 0,
+    "shares": 2,
+    "timestamp": "2026-08-06T18:14:22.512063+00:00"
+  }
+]
