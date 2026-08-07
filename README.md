@@ -7,7 +7,8 @@ Built end-to-end: **Python/FastAPI backend, React frontend, WebSocket live feed,
 
 ![Project Preview](frontend/src/assets/Screenshot1.png)
 
-**Live demo:** [pulse-mayankbelwanshi.vercel.app](https://pulse-mayankbelwanshi.vercel.app)
+**Live demo:** [pulse-mayankbelwanshi.vercel.app](https://pulse-reputation.vercel.app/)
+
 **API:** [pulse-backend.onrender.com](https://pulse-backend-b3dq.onrender.com)
 
 ---
