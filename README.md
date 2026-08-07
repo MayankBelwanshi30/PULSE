@@ -78,7 +78,7 @@ pulse/
 5. Every new mention is broadcast to all connected clients over `/ws` as a full snapshot — the frontend just renders whatever it's given
 6. React frontend subscribes over WebSocket, falls back to REST polling on reconnect, and re-syncs on demand via a **Refresh** button
 
-![Live Feed](images/Screenshot3.png)
+![Live Feed](frontend/src/assets/Screenshot2.png)
 
 ---
 ## API Reference
