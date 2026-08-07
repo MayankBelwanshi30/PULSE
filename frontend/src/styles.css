@@ -44,7 +44,7 @@ body {
   --positive: #0f9d58;
   --negative: #e4572e;
   --neutral: #b7791f;
-  --accent: #00a8e8;
+  --accent: #38c7ff;
   --shadow: 0 1px 4px rgba(0, 120, 180, 0.08);
   background: var(--bg);
   color: var(--text);
@@ -67,6 +67,11 @@ body {
   margin-bottom: 20px;
   padding: 0 4px 22px 4px;
   border-bottom: 1px solid var(--border);
+}
+.prm-logo-img {
+  height: 48px;
+  width: auto;
+  display: block;
 }
 .prm-brandmark {
   display: flex;
@@ -299,6 +304,10 @@ body {
   align-items: self-start;
   justify-content: center;
   padding-top: 8px;
+  width: 100%;
+  border-radius: 12px 12px 5px 5px;
+  min-height: 8px;
+  background: var(--accent);
 }
 .prm-platform-bar-icon {
   color: #fff;
@@ -482,7 +491,7 @@ body {
   min-height: 8px;
   background: linear-gradient(
     180deg,
-    var(--accent) 0%,
+    var(--accent) 90%,
     color-mix(in srgb, var(--accent) 25%, transparent) 100%
   );
 }

@@ -11,7 +11,7 @@ import NetworkAlerts from "./components/NetworkAlerts";
 import { getState, trackBrand, refreshData, connectSocket } from "./api";
 
 const EMPTY_STATE = {
-  brand: "Solene",
+  brand: " ",
   totalMentions: 0,
   overallScore: 0,
   counts: { positive: 0, negative: 0, neutral: 0 },
@@ -64,7 +64,7 @@ export default function App() {
   }, []);
 
   const toggleTheme = useCallback(() => {
-    setTheme((t) => (t === "dark" ? "light" : "dark"));
+    setTheme((t) => (t === "light" ? "dark":"light"));
   }, []);
 
   return (

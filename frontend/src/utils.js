@@ -1,15 +1,20 @@
-import { Hash, Camera, MessageSquare, Video, Newspaper, Music2, TrendingUp, TrendingDown, Minus, Briefcase, Users2, MessagesSquare } from "lucide-react";
+import { TrendingUp, TrendingDown, Minus } from "lucide-react";
+import { FaXTwitter, FaRedditAlien, FaRegNewspaper, FaLinkedinIn, FaFacebookF } from "react-icons/fa6";
+import { LuInstagram } from "react-icons/lu";
+import { FiYoutube } from "react-icons/fi";
+import { AiOutlineTikTok } from "react-icons/ai";
+import { MdForum } from "react-icons/md";
 
 export const PLATFORM_ICONS = {
-  x: Hash,
-  instagram: Camera,
-  reddit: MessageSquare,
-  youtube: Video,
-  news: Newspaper,
-  tiktok: Music2,
-  linkedin: Briefcase,
-  facebook: Users2,
-  forums: MessagesSquare,
+  x: FaXTwitter,
+  instagram: LuInstagram,
+  reddit: FaRedditAlien,
+  youtube: FiYoutube,
+  news: FaRegNewspaper,
+  tiktok: AiOutlineTikTok,
+  linkedin: FaLinkedinIn,
+  facebook: FaFacebookF,
+  forums: MdForum,
 };
 
 export const SENTIMENT_COLOR = {
@@ -18,7 +23,11 @@ export const SENTIMENT_COLOR = {
   neutral: "var(--neutral)",
 };
 
-export const SENTIMENT_ICON = { positive: TrendingUp, negative: TrendingDown, neutral: Minus };
+export const SENTIMENT_ICON = {
+  positive: TrendingUp,
+  negative: TrendingDown,
+  neutral: Minus,
+};
 
 export function formatCount(n) {
   if (n >= 1_000_000) return (n / 1_000_000).toFixed(1) + "M";

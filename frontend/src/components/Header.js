@@ -1,22 +1,21 @@
 import React, { useState } from "react";
-import { Search, RefreshCw, Sun, Moon, Radar } from "lucide-react";
+import { Search, RefreshCw, Sun, Moon } from "lucide-react";
 import { ic } from "../utils";
+import darkLogo from "../assets/dark_logo3.svg";
+import lightLogo from "../assets/light_logo3.svg";
 
 export default function Header({ brand, onTrack, onRefresh, theme, onToggleTheme }) {
   const [input, setInput] = useState(brand);
+  const logo = theme === "light" ? lightLogo : darkLogo;
 
   return (
     <div className="prm-header">
       <div>
         <div className="prm-brandmark">
-          <Radar size={ic(18)} color="var(--accent)" />
+          <img src={logo} alt="Pulse logo" className="prm-logo-img" />
           <span>PULSE</span>
         </div>
         <div className="prm-eyebrow">Real-time brand reputation tracker</div>
-        <p className="prm-subtitle">
-          Sentiment &amp; stance analysis · entity extraction · hashtag trend and graph
-          network analysis · threshold-based alerts
-        </p>
       </div>
       <div className="prm-controls">
         <div className="prm-search-wrap">
